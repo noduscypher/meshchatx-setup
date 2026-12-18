@@ -8,6 +8,17 @@ Setup notes, scripts, and documentation for MeshChatX on macOS and Reticulum-bas
 
 This repository documents installation, startup, configuration, and daily workflow for MeshChatX in resilient communication setups.
 
+## download
+
+Most people only need the ready-made app, no terminal:
+
+- **[meshchatx.com/download](https://meshchatx.com/download)**: official download page for Windows, macOS, Linux and Android
+- **[latest stable release](https://github.com/Quad4-Software/MeshChatX/releases/latest)** on GitHub
+
+Choose the stable version, not beta or nightly. On macOS, `mac-universal.dmg` works on Apple Silicon and Intel: open it and drag the app to Applications. If macOS blocks it, allow it in System Settings → Privacy & Security.
+
+The rest of this page is about running it from source.
+
 ## scope
 
 - local installation on macOS
